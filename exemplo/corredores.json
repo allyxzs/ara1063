@@ -1,0 +1,52 @@
+{
+  "corridors": [
+    {
+      "conflicts_per_day": 16,
+      "lighting_pct": 35,
+      "mode": "car",
+      "name": "North Arterial",
+      "pedestrians_per_hour": 900,
+      "speed_kmh": 78
+    },
+    {
+      "conflicts_per_day": 14,
+      "lighting_pct": 45,
+      "mode": "bus",
+      "name": "Central Avenue",
+      "pedestrians_per_hour": 1450,
+      "speed_kmh": 62
+    },
+    {
+      "conflicts_per_day": 18,
+      "lighting_pct": 60,
+      "mode": "mixed",
+      "name": "Market Street",
+      "pedestrians_per_hour": 1800,
+      "speed_kmh": 48
+    },
+    {
+      "conflicts_per_day": 9,
+      "lighting_pct": 25,
+      "mode": "cycling",
+      "name": "Riverside Bike Lane",
+      "pedestrians_per_hour": 650,
+      "speed_kmh": 32
+    },
+    {
+      "conflicts_per_day": 11,
+      "lighting_pct": 80,
+      "mode": "pedestrian",
+      "name": "Hospital Crossing",
+      "pedestrians_per_hour": 1200,
+      "speed_kmh": 38
+    },
+    {
+      "conflicts_per_day": 3,
+      "lighting_pct": 92,
+      "mode": "pedestrian",
+      "name": "Quiet School Zone",
+      "pedestrians_per_hour": 500,
+      "speed_kmh": 24
+    }
+  ]
+}
